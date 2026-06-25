@@ -1,0 +1,334 @@
+.fir{
+    background-color: black;
+    width: 1520px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+}
+.img1{
+    width: 50px;
+    height: 49px;
+    margin-left: 320px;
+
+}
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.item{
+    position: relative;
+    display: flex;
+    gap: 50px;
+    right: 330px;
+}
+
+.hov{
+    color: aliceblue;
+}
+.hover{
+    color: aliceblue;
+    flex-wrap: nowrap;
+}
+
+.hover:hover{
+    color:  #F57520;
+}
+
+.imgp{
+    gap: 50px;
+    display: flex;
+    position: relative;
+    right: 70px;
+}
+
+.imgbig{
+    background-image: url(1.svg);
+    width: 100%;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+.white{
+    color: aliceblue;
+    font-family: Open Sans;
+font-weight: 600;
+font-size: 60px;
+position: relative;
+left: 320px;
+top: 150px;
+}
+
+.imgmini{
+     display: flex;
+     flex-wrap: wrap;
+     width: 400px;
+height: 454px;
+gap: 48px;
+}
+
+.yy{
+    color: aliceblue;
+    position: relative;
+    left: 320px;
+    top: 48px;
+    margin-top: 40px;
+}
+
+.Pod{
+    width: 180px;
+height: 52px;
+angle: 0 deg;
+opacity: 1;
+gap: 10px;
+border-radius: 10px;
+padding-top: 16px;
+padding-right: 80px;
+padding-bottom: 16px;
+padding-left: 80px;
+ background-color: #F57520;
+display: flex;
+align-items: center;
+justify-content: center;
+color: aliceblue;
+position: relative;
+left: 320px;
+}
+
+
+
+
+main{
+    background-color: rgb(160, 155, 155);
+    height: 1000px;
+    height: 1000px;
+    margin-top: -40px;
+}
+
+.gg{
+    font-family: Open Sans;
+font-weight: 800;
+font-style: ExtraBold;
+font-size: 64px;
+leading-trim: NONE;
+line-height: 123%;
+letter-spacing: 5%;
+text-align: center;
+}
+
+.black{
+    width: 250px;
+height: 250px;
+top: 1160px;
+left: 320px;
+angle: 0 deg;
+opacity: 1;
+border-radius: 10px;
+background-color: black;
+
+}
+
+.wrap{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    width: 900px;
+height: 600px;
+top: 1160px;
+left: 320px;
+angle: 0 deg;
+opacity: 1;
+border-radius: 10px;
+margin-left: 370px;
+margin-top: 200px;
+
+}
+
+.kk{
+    width: 200;
+height: 200px;
+
+
+}
+
+.min{
+    width: 250px;
+    height: 100px;
+    border-radius: 10px;
+
+
+}
+.black:hover{
+    background-color: #F57520;
+}
+
+.jjj{
+    color: aliceblue;
+    font-weight: 600;
+}
+.lll{
+    color: aliceblue;
+    
+}
+
+.www{
+    background-image: url(aeb5585285d9280df84e9509d7d05e94696511c3.png);
+    height: 100vh;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.whi{
+    color: aliceblue;
+    margin-left: 320px;
+    position: relative;
+    top: 100px;
+    font-family: Open Sans;
+font-weight: 800;
+font-style: ExtraBold;
+font-size: 40px;
+leading-trim: NONE;
+line-height: 123%;
+letter-spacing: 5%; 
+
+    
+}
+
+.input{
+    width: 302px;
+height: 46px;
+top: 242px;
+left: 314px;
+angle: 0 deg;
+opacity: 1;
+gap: 10px;
+border-radius: 10px;
+padding-top: 10px;
+padding-right: 16px;
+padding-bottom: 10px;
+padding-left: 16px;
+margin-left: 400px;
+margin-top: 250px;
+margin-right: 500px;
+}
+
+.bbb{
+    display: flex;
+    gap: 50px;
+    width: 610зч;
+height: 354зч;
+top: 242px;
+left: 314px;
+angle: 0 deg;
+opacity: 1;
+border-radius: 10px;
+
+
+}
+.labe{
+
+}
+
+.inpu{
+       width: 302px;
+height: 70px;
+
+angle: 0 deg;
+opacity: 1;
+gap: 10px;
+border-radius: 10px;
+margin-left: 800px;
+position: relative;
+bottom: 70px;
+}
+
+.inp{
+          width: 340px;
+height: 70px;
+top: 242px;
+left: 314px;
+angle: 0 deg;
+opacity: 1;
+gap: 10px;
+border-radius: 10px;
+margin-left: 400px;
+}
+
+.in{
+ width: 340px;
+height: 70px;
+
+
+border-radius: 10px;
+position: relative;
+left: 30px;
+}
+
+.i{
+    width: 608px;
+height: 154px;
+gap: 10px;
+border-radius: 10px;
+padding-top: 10px;
+padding-right: 16px;
+padding-bottom: 10px;
+padding-left: 16px;
+position: relative;
+left: 450px;
+top: 20px;
+}
+
+.last{
+    background-image: url(44f2fddabceeca49a8fbf6a14c3f8473034541c0.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    top: 600px;
+}
+
+
+.fot{
+    width: 1520px;
+height: 200px;
+top: 3369px;
+angle: 0 deg;
+opacity: 1;
+background-color: black;
+position: relative;
+top: 400px;
+}
+
+
+.pos{
+   position: relative;
+   left: 300px;
+   top: 60px;
+}
+
+
+.kol{
+    font-family: Open Sans;
+font-weight: 700;
+font-style: Bold;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 160%;
+letter-spacing: 1%;
+color: aliceblue;
+}
+
+.kl{
+    display: flex;
+    gap: 70px;
+    position: relative;
+    left: 1000px;
+}
+
+
+
+
+
+
